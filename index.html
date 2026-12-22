@@ -847,6 +847,31 @@
     <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M18 15l-6-6-6 6"/></svg>
   </button>
 
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Visor de imagen">
+    <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+    <div class="lightbox-dialog" role="document">
+      <div class="lightbox-topbar">
+        <p class="lightbox-counter" id="lightbox-counter"></p>
+        <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Cerrar visor">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+      <div class="lightbox-figure">
+        <button class="lightbox-nav lightbox-nav--prev" id="lightbox-prev" type="button" aria-label="Imagen anterior">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+        </button>
+        <div class="lightbox-image-wrap">
+          <img class="lightbox-image" id="lightbox-image" src="" alt="" />
+        </div>
+        <button class="lightbox-nav lightbox-nav--next" id="lightbox-next" type="button" aria-label="Imagen siguiente">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+        </button>
+      </div>
+      <p class="lightbox-caption" id="lightbox-caption"></p>
+    </div>
+  </div>
+
   <script src="script.js"></script>
 </body>
 </html>
